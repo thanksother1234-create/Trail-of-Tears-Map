@@ -31,7 +31,7 @@ export function JourneySidebar({ steps, className }: JourneySidebarProps) {
     <aside id="journey" className={cn("lg:sticky lg:top-6 lg:h-fit", className)}>
       <div className="paper-panel overflow-hidden rounded-[2rem] p-6">
         <div className="rounded-[1.6rem] border border-stone-400/18 bg-[#152722] px-5 py-6 text-stone-50 shadow-[0_14px_36px_rgba(20,28,24,0.22)]">
-          <p className="section-kicker text-stone-300">The Journey</p>
+          <p className="section-kicker text-stone-300!">The Journey</p>
           <h2 className="mt-3 font-display text-4xl leading-none">{journeyGuideTitle}</h2>
           <p className="mt-4 text-sm leading-7 text-stone-200/88">{journeyGuideDescription}</p>
           <div className="mt-5 inline-flex rounded-full border border-white/10 bg-white/8 px-4 py-2 text-[0.68rem] font-semibold uppercase tracking-[0.28em] text-stone-200">
