@@ -104,7 +104,7 @@ export function StatementBanner() {
                 className="h-5 w-5 rounded-sm object-contain"
               />
               <span className="text-xs font-semibold uppercase tracking-[0.24em]">
-                Project by Riley Griffin : CC1030660
+                Project by Riley Griffin
               </span>
             </div>
             <a
