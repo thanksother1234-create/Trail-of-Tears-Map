@@ -38,5 +38,7 @@ npm run build
 
 ## Notes
 
+The atlas is available at [atlas.rileygr.dev](https://atlas.rileygr.dev/) and its [original Vercel address](https://trail-of-tears-map.vercel.app/). The site serves its app assets and feedback endpoint from the current origin. Map tiles and source citations use their respective external providers.
+
 This repository uses Vite with React and Leaflet to present the historical content as an interactive web experience. The content is focused on educational storytelling rather than a full GIS platform.
 
