@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 
 import { MobileJourneySheet } from "@/components/layout/MobileJourneySheet";
+import { PortfolioNavigation } from "@/components/layout/PortfolioNavigation";
 import { Badge } from "@/components/ui/badge";
 import type { JourneyStep, JourneyStepId } from "@/types/trail";
 
@@ -38,6 +39,7 @@ export function HeroHeader({
       <div className="absolute inset-x-0 bottom-0 h-28 bg-[linear-gradient(180deg,transparent,rgba(7,11,10,0.34))]" />
 
       <div className="relative mx-auto w-full max-w-[1920px] px-4 py-6 sm:px-6 lg:px-8 lg:py-8 xl:px-10 2xl:px-12">
+        <PortfolioNavigation />
         <div className="mb-5 flex items-center justify-between gap-4 xl:hidden">
           <MobileJourneySheet
             activeNavLabel={activeNavLabel}
