@@ -29,21 +29,12 @@ export function PortfolioNavigation() {
         <summary
           className={`flex min-h-11 cursor-pointer list-none items-center gap-2 rounded-sm hover:text-white [&::-webkit-details-marker]:hidden ${focusRing}`}
         >
-          Explore projects
+          Current project
           <ChevronDown size={15} aria-hidden="true" className="group-open:rotate-180" />
         </summary>
         <ul className="space-y-1 border-l border-white/15 pl-3">
-          <li>
-            <a
-              href="https://relay.rileygr.dev/"
-              className={`inline-flex min-h-11 items-center rounded-sm hover:text-white ${focusRing}`}
-            >
-              Relay Engineering
-            </a>
-          </li>
-          <li aria-current="page" className="flex min-h-11 flex-wrap items-center gap-x-2 text-stone-100">
+          <li aria-current="page" className="flex min-h-11 items-center text-stone-100">
             Trail of Tears Atlas
-            <span className="text-xs text-stone-300">Current project</span>
           </li>
         </ul>
       </details>
