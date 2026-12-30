@@ -23,6 +23,7 @@ function resolveNavigationState(hash: string) {
       return { navLabel: "The Lands", journeyStepId: "before-removal" as JourneyStepId };
     case "#the-law":
       return { navLabel: "The Law", journeyStepId: "the-law" as JourneyStepId };
+    case "#route-details":
     case "#route":
       return { navLabel: "The Route", journeyStepId: "the-route" as JourneyStepId };
     case "#impact":
@@ -168,7 +169,7 @@ export default function App() {
                   </div>
 
                   <div className="rounded-[1.7rem] border border-stone-400/14 bg-[linear-gradient(180deg,rgba(22,42,36,0.95),rgba(19,35,31,0.92))] p-5 text-stone-100 shadow-[0_18px_36px_rgba(22,31,27,0.16)]">
-                    <p className="section-kicker text-stone-400">How to use this atlas</p>
+                    <p className="section-kicker text-stone-300!">How to use this atlas</p>
                     <div className="mt-4 space-y-3 text-sm leading-6 text-stone-300">
                       <p>Pick one nation first, then compare it against another rather than treating all five removals as interchangeable.</p>
                       <p>Clicking a stop updates the route panel so each location sits inside a larger system of policy, transport, and survival.</p>

@@ -18,7 +18,7 @@ export function StatementBanner() {
     >
       <div className="grid gap-px bg-white/8 xl:grid-cols-[1.1fr_0.9fr_0.8fr]">
         <div id="impact" className="bg-[#11211d] p-6 sm:p-8">
-          <p className="section-kicker text-stone-400">The Human Cost</p>
+          <p className="section-kicker text-stone-300!">The Human Cost</p>
           <h3 className="mt-4 max-w-xl font-display text-4xl leading-none text-white sm:text-5xl">
             Every line on the map stands in for waiting, hunger, pressure, grief, and rebuilding.
           </h3>
@@ -56,7 +56,7 @@ export function StatementBanner() {
         </div>
 
         <div id="conclusion" className="bg-[#132620] p-6 sm:p-8">
-          <p className="section-kicker text-stone-400">Conclusion</p>
+          <p className="section-kicker text-stone-300!">Conclusion</p>
           <h3 className="mt-4 max-w-lg font-display text-3xl leading-none text-white sm:text-4xl">
             The map shows movement. The system behind it matters just as much.
           </h3>
@@ -76,7 +76,7 @@ export function StatementBanner() {
         </div>
 
         <div id="sources" className="bg-[#10201c] p-6 sm:p-8">
-          <p className="section-kicker text-stone-400">Sources</p>
+          <p className="section-kicker text-stone-300!">Sources</p>
           <p className="mt-4 text-sm leading-7 text-stone-300">
             These direct references ground the project in tribal, federal, and public-history
             sources used to identify the routes and their historical context.

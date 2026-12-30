@@ -70,14 +70,14 @@ export function MobileJourneySheet({
 
       <SheetContent side="left" className="max-w-[22rem] bg-[#142420]/98 p-5 sm:max-w-sm">
         <SheetHeader className="pr-10">
-          <p className="section-kicker text-stone-400">Navigation</p>
+          <p className="section-kicker text-stone-300!">Navigation</p>
           <SheetTitle>Open the journey, the sections, and the route notes in one place.</SheetTitle>
         </SheetHeader>
 
         <ScrollArea className="mt-6 h-[calc(100vh-12.5rem)] pr-3">
           <div className="space-y-6">
             <div>
-              <p className="section-kicker text-[0.64rem] text-stone-400">Quick jump</p>
+              <p className="section-kicker text-[0.64rem] text-stone-300!">Quick jump</p>
               <div className="mt-3 grid gap-2">
                 {navLinks.map((link) => {
                   const isActive = link.label === activeNavLabel;
@@ -103,7 +103,7 @@ export function MobileJourneySheet({
             </div>
 
             <div className="rounded-[1.6rem] border border-white/8 bg-[#101a18] p-5">
-              <p className="section-kicker text-stone-400">The Journey</p>
+              <p className="section-kicker text-stone-300!">The Journey</p>
               <h2 className="mt-3 font-display text-3xl leading-none text-white">
                 {journeyGuideTitle}
               </h2>
