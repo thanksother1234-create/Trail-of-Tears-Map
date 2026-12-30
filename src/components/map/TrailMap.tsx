@@ -1,3 +1,4 @@
+import { useReducedMotion } from "framer-motion";
 import { Fragment, useEffect } from "react";
 import {
   CircleMarker,
@@ -42,6 +43,7 @@ const indianTerritoryLabelIcon = divIcon({
 
 function MapViewport({ routes }: { routes: TrailRoute[] }) {
   const map = useMap();
+  const reduceMotion = useReducedMotion();
 
   useEffect(() => {
     const coordinates = routes.flatMap((route) => route.routeLines.flatMap((line) => line.coordinates));
@@ -51,11 +53,11 @@ function MapViewport({ routes }: { routes: TrailRoute[] }) {
     }
 
     map.fitBounds(latLngBounds(coordinates).pad(0.1), {
-      animate: true,
+      animate: !reduceMotion,
       duration: 0.9,
       maxZoom: 5.9,
     });
-  }, [map, routes]);
+  }, [map, routes, reduceMotion]);
 
   return null;
 }
